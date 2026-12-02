@@ -1,0 +1,8 @@
+{
+  "name": "js-markdown-converter",
+  "version": "1.0.0",
+  "description": "Tiny Markdown to HTML converter in plain JavaScript",
+  "main": "md2html.js",
+  "bin": { "md2html": "cli.js" },
+  "scripts": { "test": "node --test", "demo": "node cli.js sample.md demo.html" }
+}
